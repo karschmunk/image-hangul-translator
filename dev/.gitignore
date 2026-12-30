@@ -1,0 +1,6 @@
+node_modules/
+.tess-cache/
+shot-*.png
+blocks.json
+*.jpg
+*.png

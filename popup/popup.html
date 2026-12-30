@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+body{margin:0;padding:14px 16px;width:250px;font:14px/1.4 system-ui,sans-serif;background:#0a2540;color:#fff}
+h1{font-size:15px;margin:0 0 10px}
+label{display:flex;gap:8px;align-items:center;margin:8px 0}
+input{accent-color:#ff5c8a;width:16px;height:16px}
+#status{color:#b9d3ea;font-size:12px;margin:10px 0}
+#err{color:#ff9db8;font-size:12px}
+a{color:#8fd3ff}
+</style>
+</head>
+<body>
+<h1>Hangul Image Subtitles</h1>
+<label><input type="checkbox" id="enabled"> On everywhere</label>
+<label><input type="checkbox" id="site"> On for <b id="host">this site</b></label>
+<div id="status"></div>
+<div id="err"></div>
+<a href="#" id="opts">Settings</a> · <a href="#" id="clear">Clear OCR cache</a>
+<script src="../bg/settings.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
